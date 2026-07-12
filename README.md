@@ -186,7 +186,8 @@ EcoSphere/
 # 👥 Team
 
 - Kaushal Kumar Prajapati
-- Team Members
+- Anshika
+- Kritika Mishra
 
 ---
 
