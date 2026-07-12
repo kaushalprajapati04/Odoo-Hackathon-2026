@@ -4,17 +4,17 @@
 
 ## 📖 Overview
 
-EcoSphere is an ESG (Environmental, Social & Governance) Management Platform designed to help organizations monitor, manage, and improve their sustainability initiatives. The platform integrates ESG data with day-to-day business operations while encouraging employee participation through gamification.
+EcoSphere is an ESG (Environmental, Social & Governance) Management Platform designed to help organizations monitor, manage and improve their sustainability initiatives. The platform integrates ESG data with day-to-day business operations while encouraging employee participation through gamification.
 
 ---
 
 ## 🎯 Problem Statement
 
-Organizations are expected to monitor carbon emissions, promote employee well-being, and maintain governance compliance. However, ESG reporting is often manual, disconnected, and difficult to monitor in real time.
+Organizations are expected to monitor carbon emissions, promote employee well-being and maintain governance compliance. However, ESG reporting is often manual, disconnected and difficult to monitor in real time.
 
 The objective of this project is to build an ESG Management Platform that enables organizations to:
 
-- Measure Environmental, Social, and Governance performance
+- Measure Environmental, Social and Governance performance
 - Integrate operational and compliance data
 - Encourage employee participation
 - Generate ESG reports
